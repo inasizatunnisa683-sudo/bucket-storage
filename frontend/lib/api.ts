@@ -2,8 +2,7 @@
  * Klien API untuk backend NestJS.
  * Alamat backend diatur lewat variabel lingkungan NEXT_PUBLIC_API_URL.
  */
-export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:4000').replace(/\/+$/, '');
-
+export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? '').replace(/\/+$/, '');
 export interface Bucket {
   name: string;
   description: string;
