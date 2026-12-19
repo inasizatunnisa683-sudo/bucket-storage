@@ -1,6 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getSupabaseAdmin } from '@/lib/supabase-server';
-
 export async function GET() {
   try {
     const supabase = getSupabaseAdmin();
